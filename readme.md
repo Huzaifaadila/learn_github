@@ -1,1 +1,4 @@
-Halo ini adalah repository belajar github
+# Nama project
+Learning Github
+## Deskripsi
+Repository Belajar Github
